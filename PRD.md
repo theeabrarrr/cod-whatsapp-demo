@@ -144,7 +144,7 @@ Execute one milestone at a time. After verifying each milestone in isolation, up
 | Step 0 | Done | Base System Architecture & PRD finalized | `chore(step-0): bootstrap GEMINI.md` |
 | Step 0.1 | Done | Added Dual-Mode WhatsApp Confirmation Architecture (STARTER\_WAME vs. PRO\_CLOUD\_API), static WhatsApp\_Link lifecycle, wamid.\* cost filter, and cleaned duplicate sections | `chore(step-0): bootstrap GEMINI.md` |
 | Step 0.2 | Done | Created GEMINI.md persistent agent rules, .gitignore, and initialized Git repo | `chore(step-0): bootstrap GEMINI.md` |
-| Step 1 | Pending | Sheet Scaffolding (`setupSheetStructure.gs`) | `pending` |
+| Step 1 | Done | Sheet Scaffolding (`setupSheetStructure.gs`) | `feat(step-1): setupSheetStructure.gs & appsscript.json` |
 | Step 2 | Pending | Utilities & Core Functions (`utils.gs`) | `pending` |
 | Step 3 | Pending | Dual-Mode Outbound Sender & Link Cleanup (`whatsappSender.gs`) | `pending` |
 | Step 4 | Pending | Webhook Endpoint & Intent Classifier (`webhookHandler.gs`) | `pending` |
