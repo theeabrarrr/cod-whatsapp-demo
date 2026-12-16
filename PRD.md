@@ -148,5 +148,5 @@ Execute one milestone at a time. After verifying each milestone in isolation, up
 | Step 2 | Done | Utilities & Core Functions (`utils.gs`) | `feat(step-2): utils.gs core utilities` |
 | Step 3 | Done | Dual-Mode Outbound Sender & Link Cleanup (`whatsappSender.gs`) | `feat(step-3): whatsappSender.gs dual-mode sender` |
 | Step 4 | Done | Webhook Endpoint & Intent Classifier (`webhookHandler.gs`) | `feat(step-4): webhookHandler.gs & classifier` |
-| Step 5 | Pending | Custom UI Menu & Live Integration Verification (`main.gs`) | `pending` |
+| Step 5 | Done | Custom UI Menu & Live Integration Verification (`main.gs`) | `feat(step-5): main.gs menu & E2E verification` |
 
